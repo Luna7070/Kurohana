@@ -10,7 +10,6 @@ Search this page for the text on your screen (Ctrl+F).
 |---|---|
 | Fabric says something is missing | You need Minecraft 1.21.11, Fabric Loader 0.18.0 or newer and Java 21. |
 | "kurohana setup" opens | Click **install**, then start the game again. |
-| you can't find the `mods` folder | In the game: Options > Resource Packs > Open Pack Folder, then one folder up. No `mods` there? Make one. |
 | no Kurohana in the game | The `.jar` has to be in the right `mods` folder, not unpacked. See [Install](README.md#install). Start the game with Fabric. |
 | Right Alt does nothing | Press F7 or type `/kuro`. |
 | V does nothing, or two things start | Another mod uses V. Change one of the keys. |
