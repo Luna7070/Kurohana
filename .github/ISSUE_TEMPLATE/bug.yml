@@ -8,7 +8,7 @@ body:
         **Everybody can read this page.** Do not post coordinates, log files or crash reports here. Logs have your coordinates, server addresses and player names in them.
         In screenshots, cover coordinates, chat and names first.
 
-        Please look into TROUBLE.md before you write. It explains every message.
+        Please look into TROUBLE.md before you write. It explains the messages.
   - type: input
     id: version
     attributes:
