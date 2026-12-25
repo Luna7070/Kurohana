@@ -16,7 +16,6 @@ Search this page for the text on your screen (Ctrl+F).
 | no 2b2t button in the server list | Make the window bigger. |
 | a player is near | The menu closes when a player comes. Look around first. |
 | the menu broke, restart the game | Restart. `/kuro go` still works. |
-| key server doesn't answer | Check your internet, wait 10 seconds, press V again. |
 | your pc clock is wrong | Set the clock, start the game again. |
 | a new version did not load | Type `/kuro update` to see why. It tries again at the next start. |
 | this version has no updates | Get new versions by hand. |

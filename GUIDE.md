@@ -192,5 +192,5 @@ Two Kurohana files in `mods` after an update are normal, the old one goes away b
 ## Your data
 
 - The folder `kurohana-logs` next to `mods` has the last 12 trips. **Your coordinates are in there**, so do not post these files. They stay on your PC.
-- At the start it asks kurohana.cc if a key is needed. Right now none is, and it sends nothing about you.
+- At the start it checks in with kurohana.cc. It sends nothing about you.
 - Like every website, GitHub and kurohana.cc see your IP address.

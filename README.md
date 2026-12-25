@@ -2,7 +2,7 @@
 
 Fast travel for the Nether highways of 2b2t. Stand on a highway, press **V**, and it bounces along with your elytra at up to about 400 km/h.
 
-A Fabric mod for Minecraft 1.21.11. Free beta, no key.
+A Fabric mod for Minecraft 1.21.11. Free beta.
 
 ![on a highway](pictures/highway.png)
 
