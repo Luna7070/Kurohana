@@ -8,15 +8,13 @@ A Fabric mod for Minecraft 1.21.11. Free beta.
 
 ## Install
 
-**Needs:** Minecraft 1.21.11, [Fabric Loader](https://fabricmc.net/use/), [Fabric API](https://modrinth.com/mod/fabric-api), [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) 4.4.15
+1. Install [Fabric](https://fabricmc.net/use/) for Minecraft 1.21.11.
+2. Put the [Kurohana `.jar`](https://github.com/Luna7070/Kurohana/releases/latest) into your `mods` folder.
+3. Start the game.
 
-1. Install Fabric Loader for 1.21.11.
-2. Drop the [Kurohana `.jar`](https://github.com/Luna7070/Kurohana/releases/latest) into your `mods` folder.
-3. Start the game. If Fabric API or ViaFabricPlus is missing, click **install** and start again.
+**Requires** [Fabric API](https://modrinth.com/mod/fabric-api) and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) 4.4.15. If they are missing, Kurohana offers to install them.
 
-The server list then shows **2b2t: ready**. If not, click that button.
-
-*Can't find the `mods` folder? In the game: Options > Resource Packs > Open Pack Folder, then one folder up.*
+The server list shows **2b2t: ready** when everything is set. If not, click that button.
 
 ![the server list](pictures/server-list.png)
 
