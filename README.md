@@ -11,15 +11,14 @@ It is a client mod for Minecraft 1.21.11 with Fabric.
 
 ## Install
 
-**The easy way:** get `kurohana-...mrpack` from the [newest release](https://github.com/Luna7070/Kurohana/releases/latest). In Prism Launcher choose **Add Instance**, then **Import**, and pick that file. The Modrinth App can import it too. It makes a new instance and downloads Fabric API, ViaFabricPlus and, if you want them, four mods for more fps (Sodium, FerriteCore, ImmediatelyFast, Entity Culling). They all come from Modrinth. Put your client in there too if you use one, then go on with step 5.
+This works with every launcher.
 
-**By hand,** into the instance you already have:
-
-1. Install [Fabric](https://fabricmc.net/use/) for Minecraft 1.21.11.
-2. Get Kurohana here: https://github.com/Luna7070/Kurohana/releases/latest
-3. Put the `.jar` file into your `mods` folder. Do not unpack it.
-4. Start the game. If something is missing, the Kurohana setup opens. Click **install**: it gets [Fabric API](https://modrinth.com/mod/fabric-api) and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) 4.4.15 from Modrinth. Then start the game again.
-5. Open the server list. The button at the top should say **2b2t: ready**. If it says **add it** or **not ready**, click it.
+1. Install [Fabric](https://fabricmc.net/use/) for Minecraft 1.21.11 and start the game with it once.
+2. Download the `.jar` from the [newest release](https://github.com/Luna7070/Kurohana/releases/latest). Do not unpack it.
+3. Open your mods folder: in the game, go to **Options > Resource Packs > Open Pack Folder**, then go one folder up. There is a folder called `mods`. If not, make one.
+4. Put the `.jar` in there and start the game again.
+5. If something is missing, the Kurohana setup opens. Click **install**: it gets [Fabric API](https://modrinth.com/mod/fabric-api) and [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) 4.4.15 from Modrinth. Then start the game again.
+6. Open the server list. The button at the top should say **2b2t: ready**. If it says **add it** or **not ready**, click it.
 
 ![the server list](pictures/server-list.png)
 

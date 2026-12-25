@@ -15,7 +15,7 @@ Kurohana tells you in a short text what is wrong. Search this page for that text
 |---|---|---|
 | Fabric says that a mod is missing or does not fit | Kurohana needs Minecraft 1.21.11, Fabric Loader 0.18.0 or newer, and Java 21 | Install what Fabric names there. |
 | A window "kurohana setup" opens and the game closes | Fabric API or ViaFabricPlus is missing | Click **install**, then start the game again. ViaFabricPlus is only for fast and extreme, for that it asks one time. |
-| The game starts, but there is no Kurohana | The file is in the wrong folder, was unpacked, or you started the game without Fabric | Put the `.jar` into the `mods` folder of the right profile. |
+| The game starts, but there is no Kurohana | The file is in the wrong folder, was unpacked, or you started the game without Fabric | Put the `.jar` into the right `mods` folder, see [Install](README.md#install). |
 | Right alt does nothing | Another mod or your keyboard uses that key | Press F7, type `/kuro`, or change the key in the options. |
 | V does nothing, or two things start at once | Another mod uses V too | Change one of the two keys. `/kuro go` works too. |
 | The menu closes by itself: "a player is near" | It closes when a player comes in sight or when you get hurt, so that you can react | Look around first. |

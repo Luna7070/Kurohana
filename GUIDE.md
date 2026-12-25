@@ -45,8 +45,6 @@ You need these things:
 - 2b2t joined as 1.20.4, see [below](#joining-2b2t-as-1204)
 - for extreme: best with a totem in your off hand. Without one it goes too, but it warns you
 
-
-
 On a highway, these things can be in your bag. Kurohana puts them into the hotbar before it starts. The totem is different: you or your client must put it into the off hand.
 
 **Fast** only speeds up when it sees enough road. If the server does not take the full speed, it goes on a bit slower and tries again about ten minutes later.
