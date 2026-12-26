@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.10
+
+- It always gets new versions by itself. The switch is gone.
+
 ## 1.0.9
 
 - Work inside the mod. Nothing changes for you.

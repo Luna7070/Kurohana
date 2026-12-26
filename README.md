@@ -52,7 +52,6 @@ These are averages from the real 2b2t. Fast and extreme join 2b2t as 1.20.4, Kur
 | mend | repairs your elytra with xp bottles |
 | highway | only starts on a highway |
 | dodge | tries to get past things in the way without stopping |
-| updates | gets new versions by itself |
 
 Something missing? The menu shows it:
 

@@ -181,7 +181,7 @@ Only you see them.
 | `/kuro sounds` | all sounds on or off |
 | `/kuro bottles 2` | how fast it throws xp bottles, 1 is fastest |
 | `/kuro fps 60` | most fps while you travel. 0 leaves it to the game |
-| `/kuro update` | updates on or off |
+| `/kuro update` | says if a new version is ready |
 
 ## Updates
 
