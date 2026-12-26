@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.9
+
+- Work inside the mod. Nothing changes for you.
+- It needs internet at the first start.
+
 ## 1.0.8
 
 The first public beta.
