@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.11
+
+- The setup window looks new.
+
 ## 1.0.10
 
 - It always gets new versions by itself. The switch is gone.
