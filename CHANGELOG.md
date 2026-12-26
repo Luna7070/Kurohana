@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.12
+
+- Work inside the mod. Nothing changes for you.
+
 ## 1.0.11
 
 - The setup window looks new.
